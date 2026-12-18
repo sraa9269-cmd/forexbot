@@ -1,0 +1,2 @@
+# forexbot
+analysis 
